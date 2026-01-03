@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Single Product Bill</title>
+    <link rel="stylesheet" href="style/css">
+</head>
+
+<body>
+
+    <div class="bill">
+
+        <h1 class="title">BILL</h1>
+
+        <div class="shop-details">
+            <p><strong>Shop:</strong> ABC Store</p>
+            <p><strong>Date:</strong> 19-12-2025</p>
+            <p><strong>Bill No:</strong> 001</p>
+        </div>
+
+        <table>
+            <tr>
+                <th>Product Name</th>
+                <th>Price (₹)</th>
+                <th>Quantity</th>
+                <th>Total (₹)</th>
+            </tr>
+            <tr>
+                <td id="pname"></td>
+                <td id="price"></td>
+                <td id="qty"></td>
+                <td id="total"></td>
+            </tr>
+        </table>
+
+        <div class="net-total">
+            <p>Net Total: <span id="net"></span></p>
+        </div>
+
+        <div class="sign">
+            <p>Customer Signature</p>
+            <p>Authorized Signature</p>
+        </div>
+
+    </div>
+
+    <script>
+        let pname = prompt("Enter product name");
+        let price = parseFloat(prompt("Enter price"));
+        let qty = parseInt(prompt("Enter quantity"));
+
+        let total = price * qty;
+
+        document.getElementById("pname").innerText = pname;
+        document.getElementById("price").innerText = price;
+        document.getElementById("qty").innerText = qty;
+        document.getElementById("total").innerText = total;
+        document.getElementById("net").innerText = "₹" + total;
+    </script>
+
+</body>
+
+</html>
